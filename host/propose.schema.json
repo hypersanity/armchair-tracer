@@ -1,0 +1,1 @@
+{"type": "object", "additionalProperties": false, "required": ["start_time", "start_words", "includes_other_voice", "reason", "confidence"], "properties": {"start_time": {"type": "string"}, "start_words": {"type": "string"}, "includes_other_voice": {"type": "boolean"}, "reason": {"type": "string"}, "confidence": {"type": "string", "enum": ["high", "medium", "low"]}}}
