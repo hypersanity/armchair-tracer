@@ -34,6 +34,7 @@ YouTube's Terms of Service (as shown on 30 November 2026) don't allow accessing 
 ## Demo
 
 https://github.com/user-attachments/assets/5be380cd-e729-4cba-8535-698165237a47
+
 _Note_: the Demo shows version 0.8 working within the Chrome Browser.
 
 ## Install
