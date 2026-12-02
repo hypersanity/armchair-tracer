@@ -33,9 +33,8 @@ YouTube's Terms of Service (as shown on 30 November 2026) don't allow accessing 
 
 ## Demo
 
-<!-- TODO before publishing: add the demo, a Creative Commons-licensed video (its licence checked before it goes in). -->
-
-_Note_. the Demo shows version 0.8 working within the Chrome Browser.
+https://github.com/user-attachments/assets/5be380cd-e729-4cba-8535-698165237a47
+_Note_: the Demo shows version 0.8 working within the Chrome Browser.
 
 ## Install
 
@@ -69,7 +68,7 @@ While I am sure that there are many similar tools out there, the closest public 
 
 ## Not affiliated
 
-Not affiliated with or endorsed by YouTube, Google, OpenAI or Anthropic; their trademarks belong to their owners.
+Not affiliated with or endorsed by YouTube, Google, OpenAI, Anthropic, DeepSeek, Ollama, or Nous Research; their trademarks belong to their owners.
 
 ## License
 Copyright © 2026 Philip Ruehling (philip@hypersane.net)
