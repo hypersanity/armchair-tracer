@@ -1,0 +1,7 @@
+runs/*/*/_host/pages/
+runs/*/*.host/pages/
+runs/bridge/
+runs/propose/
+runs/transcribe/
+__pycache__/
+.DS_Store

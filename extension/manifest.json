@@ -1,0 +1,13 @@
+{
+ "manifest_version": 3,
+ "name": "Armchair Tracer",
+ "version": "0.13.0",
+ "version_name": "0.8",
+ "description": "Mark a passage while you watch; your own Codex checks the claims in it and shows a card with sources.",
+ "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApxBsdnefENsCJBQL/zvGXLfKTU9TxIqLbdHGyPW5+0fhPEVnx4HcebzsPB+2V9UqC0iIMyc0AM3K80mqr3tMEPGYKGhZTtZoMYVia/PU+QmxWoDE8FgQMhpQ0fNZ62lE31CgwSE8RfZANk/vk6CWy3uHHg/7x8Vqrm2q32HJqBRU1k5gn81OIuYfRvBB+z6O6otZSi2iJJGFC0E6m/JElscVZTIKTg+Ki+SPH40qI4EMpX5FSEjp+31jLR8hdM7Eop9zJ1LqHr277RoLCHXvaVlulwLmXTY6G+TghK8T2hTo/vT1hK6Vi5BfltCXPSegkmZyeu1JUMztOheuYAm22wIDAQAB",
+ "permissions": ["nativeMessaging"],
+ "background": {"service_worker": "background.js"},
+ "content_scripts": [
+  {"matches": ["https://www.youtube.com/*"], "js": ["lib.js", "captions.js", "content.js"], "run_at": "document_idle"}
+ ]
+}

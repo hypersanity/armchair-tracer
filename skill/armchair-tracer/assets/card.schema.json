@@ -1,0 +1,136 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Armchair Tracer card v0.5",
+ "type": "object",
+ "required": [
+  "id",
+  "mark_time",
+  "speaker_label",
+  "marked_words",
+  "move",
+  "prompted_by",
+  "attribution",
+  "testable_claims",
+  "limits"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "mark_time": {
+   "type": "string"
+  },
+  "speaker_label": {
+   "type": "string"
+  },
+  "marked_words": {
+   "type": "string"
+  },
+  "move": {
+   "type": "object",
+   "required": [
+    "label",
+    "why"
+   ]
+  },
+  "prompted_by": {
+   "type": "object",
+   "required": [
+    "status",
+    "spans",
+    "explanation"
+   ],
+   "properties": {
+    "status": {
+     "enum": [
+      "found",
+      "nothing specific",
+      "outside the clip",
+      "unsure"
+     ]
+    },
+    "spans": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "quote",
+       "speaker_label",
+       "time"
+      ]
+     }
+    }
+   }
+  },
+  "attribution": {
+   "type": "object",
+   "required": [
+    "originator",
+    "speaker_stance",
+    "evidence_words"
+   ]
+  },
+  "testable_claims": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "object",
+    "required": [
+     "claim",
+     "owner",
+     "kind",
+     "transcript_quote",
+     "checkable_now",
+     "prior_verdict_without_research",
+     "searches",
+     "verdict",
+     "evidence_statement",
+     "sources",
+     "reasoning"
+    ],
+    "properties": {
+     "evidence_statement": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     },
+     "verdict": {
+      "enum": [
+       "supported",
+       "refuted",
+       "not enough evidence",
+       "conflicting evidence or cherry-picked",
+       "not checked"
+      ]
+     },
+     "prior_verdict_without_research": {
+      "enum": [
+       "supported",
+       "refuted",
+       "not enough evidence",
+       "conflicting evidence or cherry-picked",
+       "can't say without research"
+      ]
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "url",
+        "publisher",
+        "date",
+        "passage",
+        "evidence_file",
+        "bears_on"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "limits": {
+   "type": "string"
+  }
+ }
+}
