@@ -9,22 +9,22 @@
 
 ## Use cases
 
-This tool is about identifying and disposing the garbage as quickly as possible. Some examples:
-- a science guru who is trying to explain the effects of [insert  miracle cure] on your health, but they also sell it as a health product. 
+This tool is about identifying and disposing of the garbage as quickly as possible. Some examples:
+- a science guru who is trying to explain the effects of [insert miracle cure] on your health, but they also sell it as a health product. 
 - a business guru who is trying to explain market behavior based on vague information, without a source in sight.
 - a pseudoscientific influencer who is trying to advocate for ideological views, for clout.
 
-These are obvious examples. But there are also less obvious examples, where highly praised public figures with deep expertise in one domain, either make mistakes or deliberately misinform the viewer to save face because they overreach in another. Another useful example is when one person accuses another about having the facts wrong, which we often see during heated political debates.
+These are obvious examples. But there are also less obvious examples, where highly praised public figures with deep expertise in one domain either make mistakes or deliberately misinform the viewer to save face because they overreach in another. Another useful example is when one person accuses another about having the facts wrong, which we often see during heated political debates.
 
 The tool is meant to sample moments that trigger your personal bullshit detector, but the verdicts shouldn't be taken for granted.
 
 ## Positioning Notes
 
 With regard to factchecking on social media, I wish to present several assumptions of mine, which may even be in conflict with the usefulness of the tool.
-1. As individuals, we can neither be experts, nor knowledgeable in every known domain.
-2. With the rapid developments of social media services designed to capture retention, it seems that information-is-power-mindset has never been more salient.
-3. Since Social Media feeds us with a wide range of signals and even more noise, outsourcing intelligence and deciding on a signals' quality through sentimental consensus, may be a failing strategy despite its historic evolutionary significance.
-4. The  aforementioned is not only fueled by survival instincts, but also fueled by our greed for power. This is a high-risk-high-reward tradeoff because over-reliance on what others have to say makes us gullible (I acknowledge that the same goes for trusting the output of LLM, but it requires more nuance, since 1) the user decides how to interact with it, 2) LLM models hallucinate less with every generation even if the risk is never zero, but I find that trivial for low stakes information seeking).
+1. As individuals, we can neither be experts nor knowledgeable in every known domain.
+2. With the rapid developments of social media services designed to capture retention, it seems that the information-is-power-mindset has never been more salient.
+3. Since social media feeds us with a wide range of signals and even more noise, outsourcing intelligence and deciding on a signal's quality through sentimental consensus may be a failing strategy despite its historic evolutionary significance.
+4. The aforementioned is not only fueled by survival instincts but also by our greed for power. This is a high-risk-high-reward tradeoff because over-reliance on what others have to say makes us gullible (I acknowledge that the same goes for trusting the output of LLM, but it requires more nuance, since 1) the user decides how to interact with it, and 2) LLM models hallucinate less with every generation even if the risk is never zero, but I find that trivial for low-stakes information seeking).
 5. Some of us may just be looking for belongingness online, which could increase the danger because it could mean surrendering to the opinions of others.
 
 ## Why it doesn't check whole videos
